@@ -2682,6 +2682,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [ORYKSA AI Employees](https://mcp.oryksa.com) `https://mcp.oryksa.com`
   [![ORYKSA AI Employees MCP connector](https://glama.ai/mcp/connectors/com.oryksa/ai-employees/badges/score.svg)](https://glama.ai/mcp/connectors/com.oryksa/ai-employees)
   🔐 - Add an AI support agent to the site you build: it learns every page and answers visitors by chat and voice.
+- [Peeve](https://peeve.ai) `https://mcp.peeve.ai/mcp`
+  [![Peeve MCP connector](https://glama.ai/mcp/connectors/ai.peeve.mcp/peeve/badges/score.svg)](https://glama.ai/mcp/connectors/ai.peeve.mcp/peeve)
+  🔐 - Answer hand-offs, look up customers, work leads and manage your team in Peeve, an AI customer support agent.
 - [SavantCat Answers](https://savantcat.cn/mcp/) `https://savantcat.cn/mcp`
   [![SavantCat Answers MCP connector](https://glama.ai/mcp/connectors/cn.savantcat/answers/badges/score.svg)](https://glama.ai/mcp/connectors/cn.savantcat/answers)
   🔓 - China's GB/T 47746-2026 AI customer-service standard: clause Q&A, self-check list and filing rules.
