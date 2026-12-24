@@ -2191,6 +2191,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔓 - Find local UK tradespeople, inspect real listings and service options, and return public profile links.
 ### 🚗 <a name="sales"></a>Sales
 
+- [Autotouch AI](https://www.autotouch.ai) `https://app.autotouch.ai/api/connected-apps/mcp`
+  🔐 - AI-first B2B sales engagement platform: Research Tables, 5-provider email/mobile enrichment, multichannel email/LinkedIn/dialer sequences with approval before outreach goes out, and 2-way Attio & HubSpot sync.
 - [EximAgent](https://eximagent.ai) `https://mcp.eximagent.ai/mcp`
   [![EximAgent MCP connector](https://glama.ai/mcp/connectors/ai.eximagent/eximagent/badges/score.svg)](https://glama.ai/mcp/connectors/ai.eximagent/eximagent)
   🔐 - AI agent team for export-import: find buyers and write outreach, analyze trade data, check HS codes, tariffs and OFAC.
